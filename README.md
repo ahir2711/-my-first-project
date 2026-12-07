@@ -1,17 +1,19 @@
-# 💰 Expense Tracker - M1
+# M2 - NumPy Sales Report
 
-CLI Expense Tracker using Python functions.
+**File Name:** sales_report.ipynb
 
-## Features
-- Add Expense with validation
-- Categories: Food, Travel, Study, Shopping, Other
-- Total + Category-wise Total
-- Show All Expenses
+## What I Did
+1. Generate synthetic sales arrays with seed(10)
+2. Add invalid entries: -500, NaN, 999999
+3. Clean with nan_to_num, mask, clip
+4. Calculate regional totals
+5. Write summary.csv
 
-## How to Run
-python expense_tracker.py
+## Output I Got
+Regional Total: [12924. 14997. 57784. 23316.]
+Grand Total: 109021.0
+Best Region: East
 
-## Demo
-1. Add Rs.500 Food - Lunch
-2. Add Rs.200 Travel - Bus
-3. Show Summary -> Total: Rs.700
+## Conclusion
+Clean karya vagar Total khoto aave.
+Cleaning pachi sachu Total 109021 aave che.
