@@ -95,7 +95,7 @@ with p2:
 
 if st.button("🚀 Predict Priority", use_container_width=True):
     try:
-        model = joblib.load("model.joblib")
+        model = joblib.load(os.path.join(os.path.dirname(__file__), "model.joblib"))
         input_data = pd.DataFrame([{"category":category,"area":area,"month":month,"days_pending":days_pending}])
         prediction = model.predict(input_data)[0]
     except:
