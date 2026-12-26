@@ -1,0 +1,11 @@
+category,area,month,days_pending,priority,is_monsoon,is_weekend,pending_bucket
+Road,Adajan,2,2,Low,0,0,Low
+Water,Udhna,3,15,High,0,0,High
+Drainage,Katargam,4,7,Medium,0,0,Medium
+Streetlight,Vesu,5,3,Low,0,0,Low
+Garbage,Varachha,6,12,High,1,0,High
+Road,Adajan,7,1,Low,1,0,Low
+Water,Udhna,8,9,Medium,1,0,High
+Drainage,Katargam,9,4,Low,1,0,Medium
+Streetlight,Vesu,10,6,Medium,0,0,Medium
+Garbage,Varachha,1,10,High,0,0,High
