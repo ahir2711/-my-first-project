@@ -1,1 +1,8 @@
-numpy==2.0.0
+streamlit
+pandas
+numpy
+scikit-learn
+joblib
+plotly
+matplotlib
+seaborn
