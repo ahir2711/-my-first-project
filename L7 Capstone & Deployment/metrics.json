@@ -1,0 +1,73 @@
+{
+  "cv_f1_macro": {
+    "baseline_dummy": 0.2671,
+    "logistic_regression": 0.9287,
+    "random_forest": 1.0
+  },
+  "best_model": "random_forest",
+  "best_params": {
+    "clf__max_depth": "None",
+    "clf__min_samples_leaf": "1",
+    "clf__n_estimators": "100"
+  },
+  "best_cv_f1_macro": 1.0,
+  "test_accuracy": 1.0,
+  "test_f1_macro": 1.0,
+  "confusion_matrix": [
+    [
+      66,
+      0,
+      0
+    ],
+    [
+      0,
+      16,
+      0
+    ],
+    [
+      0,
+      0,
+      16
+    ]
+  ],
+  "classification_report": {
+    "high": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 66.0
+    },
+    "low": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 16.0
+    },
+    "medium": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 16.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 98.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 98.0
+    }
+  },
+  "limitations": [
+    "Dataset is small with only 487 rows",
+    "Priority is imbalanced with 67% high priority",
+    "100% accuracy suggests priority follows a rule based on days_pending, real data may give lower accuracy",
+    "Only 4 features are used, no complaint text, location coordinates, or department workload",
+    "Model is trained on one city area data, may not generalize to other cities"
+  ]
+}
