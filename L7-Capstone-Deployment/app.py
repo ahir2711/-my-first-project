@@ -3,6 +3,8 @@ import pandas as pd
 import pickle
 import json
 import os
+from pathlib import Path
+BASE_DIR = Path(__file__).parent
 
 st.set_page_config(page_title="Civic Complaint Analytics", layout="wide", page_icon="🏙️")
 
@@ -22,7 +24,7 @@ st.title("🏙️ Public Complaint & Civic Issue Analytics")
 st.caption("L7 Capstone & Deployment Project | Smart City Dashboard")
 
 # Data - Clean file only, 487 rows
-df = pd.read_csv("complaints_clean.csv")
+df = pd.read_csv(BASE_DIR / "complaints_clean.csv")
 df.columns = [c.strip().lower() for c in df.columns]
 for col in ["category", "area", "priority"]:
     df[col] = df[col].astype(str).str.strip().str.lower()
@@ -73,7 +75,7 @@ st.divider()
 
 # Prediction
 st.header("🔮 Predict Complaint Priority")
-with open("model.pkl", "rb") as f:
+with open(BASE_DIR / "model.pkl", "rb") as f:
     model = pickle.load(f)
 
 p1, p2 = st.columns(2)
@@ -105,7 +107,7 @@ st.divider()
 st.header("Model Performance")
 
 try:
-    with open("metrics.json") as f:
+    with open(BASE_DIR / "metrics.json") as f:
         metrics = json.load(f)
 
     col1, col2, col3 = st.columns(3)
