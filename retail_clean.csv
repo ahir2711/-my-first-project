@@ -1,0 +1,5 @@
+InvoiceNo,CustomerID,InvoiceDate,Quantity,UnitPrice,Payment-Method,Product,Category,Country,PaymentMethod,Sales,Month
+1001,101,2024-05-01,10,20,Cash,Pen,Stationer,India,Unknown,200,2024-05-01
+1002,102,2024-06-01,5,500,Card,Bag,Fashion,UK,Unknown,2500,2024-06-01
+1003,101,2024-07-01,2,50,UPI,Notebook,Stationer,India,Unknown,100,2024-07-01
+1004,103,2024-01-02,1,100,Card,headphone,Electronics,USA,Unknown,100,2024-01-01

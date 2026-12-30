@@ -1,0 +1,6 @@
+Order_ID,Product,Price,Order_Date,Stock
+1,T-Shirt,499.0,2024-01-05,50
+2,Jeans,1299.0,2024-01-06,20
+3,Unknown,1499.0,2024-01-07,15
+3,Jeans,1299.0,2024-01-06,20
+4,Kurti,1299.0,2024-01-08,30

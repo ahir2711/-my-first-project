@@ -1,0 +1,5 @@
+L3 - Nested Queries, CASE, CTEs
+Nested Query = Query inside Query
+CASE = If-Else in SQL
+CTE = WITH se banaveli Temporary Table
+Business Use = Customer ne VIP, Regular, New ma Segment karva
